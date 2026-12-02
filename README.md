@@ -38,3 +38,6 @@ cd tidewrack
 ## Playing
 Type a number and press Enter to choose an option. Nothing is marked for you:
 write what you notice in the log book. Your log is saved to `tidewrack_log.txt`.
+
+git clone https://github.com/Francesconanetti1234/Tidewrack-Alpha-0.0.1.git
+cd Tidewrack-Alpha-0.0.1
