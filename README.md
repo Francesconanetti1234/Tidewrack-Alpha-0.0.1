@@ -1,6 +1,5 @@
 # Tidewrack-Alpha-0.0.1
 
-# Tidewrack
 
 A survival-management mystery in the terminal. You are Ines Calloway, keeper of
 Gannet Rock Lighthouse, 1953. This prototype covers one full day: Dawn, Day,
